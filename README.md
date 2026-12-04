@@ -1,8 +1,8 @@
 # Hi, I'm Balaji Kamalanathan 👋
 
-**IT Manager, Healthcare Systems Architect & DevOps Engineer · East Coast Hospitals Ltd (Puducherry, India)**
+**DevOps Engineer, Systems & Cloud Infrastructure Automation · Healthcare Systems Builder (Puducherry, India)**
 
-I design, automate, and operate end-to-end hospital software and infrastructure — spanning an in-house **2,464+ staff HRMS & Payroll suite**, containerized **DCM4CHEE / OHIF PACS medical imaging stacks**, **Ansible server playbooks**, and **Docker + Jenkins + GitHub Actions CI/CD** pipelines.
+With **10+ years** managing server infrastructure, virtualization, and datacenter operations at **East Coast Hospitals Ltd** and enterprise client sites, I design and operate **20+ container Portainer/Docker stacks**, **Azure, Hyper-V/ESXi & Terraform/Ansible** automation, **Prometheus / Grafana / Loki & Wazuh SIEM** observability, containerized **DCM4CHEE / OHIF PACS**, and an in-house **2,464+ staff HRMS & Payroll platform**.
 
 🌐 **Interactive Portfolio & Screenshots:** https://meeraji4u.github.io
 
@@ -25,17 +25,22 @@ I design, automate, and operate end-to-end hospital software and infrastructure 
 
 ### 🛠️ Core Tech Stack
 
+**Cloud, Infra & Security:** Microsoft Azure (`Azure AD`, `Azure Arc`), `Terraform`, `Ansible`, `Hyper-V`, `VMware ESXi`, `Prometheus / Grafana / Loki`, `Wazuh SIEM`, `Zabbix`, `NetBackup`, `FortiGate 120G`, `Sophos XGS 2100`
+
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker_&_Portainer-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana_&_Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16/17-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis_7-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo_SDK_57-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
 ---
