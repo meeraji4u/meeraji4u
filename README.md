@@ -38,5 +38,5 @@ I architect, build, and operate internal enterprise systems for healthcare opera
 
 ### 📫 Connect
 - 🌐 **Portfolio Site:** `https://meeraji4u.github.io`
-- 💼 **LinkedIn:** `https://linkedin.com/in/YOUR_LINKEDIN`
-- 📧 **Email:** `your.email@example.com`
+- 💼 **LinkedIn:** `https://www.linkedin.com/in/balaji-kamalanathan-1420b0231/`
+- 📧 **Email:** `meeraji4u@icloud.com`
